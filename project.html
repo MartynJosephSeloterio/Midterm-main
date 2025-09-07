@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Projects - Martyn Joseph Seloterio</title>
+  <style>
+    /* Reset and Base */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; line-height: 1.6; background: #f4f4f4; color: #333; }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+
+    /* Container */
+    .container { width: 90%; max-width: 1100px; margin: 0 auto; }
+
+    /* Header */
+    header { background: #222; padding: 1rem 0; }
+    header .logo { color: #fff; font-size: 1.5rem; font-weight: bold; }
+    .nav-links { list-style: none; display: flex; gap: 1.5rem; }
+    .nav-links a { color: #fff; transition: color 0.3s; }
+    .nav-links a:hover { color: #f39c12; }
+    nav { display: flex; justify-content: space-between; align-items: center; }
+
+    /* Projects */
+    #projects { padding: 4rem 0; }
+    .section-title { text-align: center; font-size: 2rem; margin-bottom: 2rem; color: #222; }
+    .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+    .project-card { background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: transform 0.3s; }
+    .project-card:hover { transform: translateY(-5px); }
+    .project-img { width: 100%; height: 180px; object-fit: cover; }
+    .project-info { padding: 1rem; }
+    .project-info h3 { margin-bottom: 0.5rem; }
+    .project-links { margin-top: 0.8rem; }
+    .btn { display: inline-block; background: #f39c12; color: #fff; padding: 0.5rem 1rem; border-radius: 5px; transition: background 0.3s; }
+    .btn:hover { background: #e67e22; }
+
+    /* Footer */
+    footer { background: #222; color: #fff; text-align: center; padding: 1rem 0; margin-top: 2rem; }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav class="container">
+      <a href="seloterio.html" class="logo">Portfolio</a>
+      <ul class="nav-links">
+        <li><a href="seloterio.html#about">About</a></li>
+        <li><a href="project.html">Projects</a></li>
+        <li><a href="seloterio.html#skills">Skills</a></li>
+        <li><a href="seloterio.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title">My Projects</h2>
+      <div class="projects-grid">
+
+        <!-- ApartmentHub -->
+        <div class="project-card">
+          <img src="apartment.jpg" alt="ApartmentHub" class="project-img">
+          <div class="project-info">
+            <h3>ApartmentHub</h3>
+            <p>A platform that connects clients and tenants with a simple, modern, and efficient system for apartment listings.</p>
+          </div>
+        </div>
+
+        <!-- My PokéBuddy -->
+        <div class="project-card">
+          <img src="pokebuddy.jpg" alt="My PokéBuddy" class="project-img">
+          <div class="project-info">
+            <h3>My PokéBuddy</h3>
+            <p>An interactive Pokémon app where you can feed, play, and rest with your Pokémon companion.</p>
+          </div>
+        </div>
+
+        <!-- Java Programming -->
+        <div class="project-card">
+          <img src="OIP1.jpg" alt="Java Programming Project" class="project-img">
+          <div class="project-info">
+            <h3>Java Programming</h3>
+            <p>Demonstration of my Java programming skills including object-oriented concepts and application development.</p>
+          </div>
+        </div>
+
+        <!-- NetBeans Master -->
+        <div class="project-card">
+          <img src="OIP2.jpg" alt="NetBeans Project" class="project-img">
+          <div class="project-info">
+            <h3>NetBeans Master</h3>
+            <p>Showcase of my projects developed using NetBeans IDE with various Java applications.</p>
+            <div class="project-links">
+              <a href="https://www.youtube.com/watch?v=DLgEkvfAhjc" class="btn" target="_blank">Watch on YouTube</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual Code Master -->
+        <div class="project-card">
+          <img src="OIP3.jpg" alt="Visual Code Project" class="project-img">
+          <div class="project-info">
+            <h3>Visual Code Master</h3>
+            <p>My web development projects built using Visual Studio Code with HTML, CSS, and JavaScript.</p>
+            <div class="project-links">
+              <a href="https://youtu.be/rsHcHqQkAWk" class="btn" target="_blank">Watch on YouTube</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Martyn Joseph Seloterio. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
